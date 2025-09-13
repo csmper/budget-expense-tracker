@@ -1,0 +1,22 @@
+<section class="notifications container mt-5">
+	<div class="card mb-4">
+		<div class="card-body">
+			<h1 class="card-title mb-4">Notifications</h1>
+			<ul class="list-group mb-4">
+				@for (note of all; track note.id) {
+					<li class="list-group-item d-flex justify-content-between align-items-center" [class.read]="note.read">
+						<div>
+							<span class="fw-bold text-uppercase">{{ note.type }}</span>
+							<span class="ms-2">{{ note.message }}</span>
+						</div>
+						<div>
+							<button class="btn btn-sm btn-outline-success me-2" (click)="markAsRead(note.id)">Mark as Read</button>
+							<button class="btn btn-sm btn-outline-danger" (click)="removeNotification(note.id)">Remove</button>
+						</div>
+					</li>
+				}
+			</ul>
+			<p class="mb-0">Unread: <span class="fw-bold text-danger">{{ unreadCount() }}</span></p>
+		</div>
+	</div>
+</section>
