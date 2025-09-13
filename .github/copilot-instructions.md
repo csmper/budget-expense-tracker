@@ -1,6 +1,6 @@
-# Copilot Instructions for BudgetExpenseTracker
+# Copilot Instructions for Budget Expense Tracker
 
-This guide enables AI coding agents to work productively in the BudgetExpenseTracker Angular project. Follow these project-specific conventions and workflows for best results.
+This guide enables AI coding agents to work productively in the Budget Expense Tracker Angular project. Follow these project-specific conventions and workflows for best results.
 
 ## Project Architecture
 - **Framework:** Angular 20+ (standalone components, signals, strict typing)
