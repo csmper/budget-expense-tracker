@@ -1,3 +1,17 @@
 {
-    "CodeGPT.apiKey": "Github"
+    "CodeGPT.apiKey": "Github",
+    "[gherkin]": {
+        "editor.defaultFormatter": "gherkin-syntax.gherkin-syntax",
+        "editor.formatOnSave": false,
+        "editor.diagnostics.enabled": false
+    },
+    "gherkinLanguageServer.glue": [
+        "e2e/features/step_definitions/**/*.{ts,js}"
+    ],
+    "gherkinLanguageServer.features": [
+        "e2e/features/**/*.feature"
+    ],
+    "gherkinLanguageServer.diagnost": false,
+    "cucumberautocomplete.skipDocStringsFormat": true,
+    "cucumberautocomplete.formatOnSave": false
 }

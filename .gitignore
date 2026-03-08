@@ -37,6 +37,12 @@ yarn-error.log
 testem.log
 /typings
 
+# BDD and Testing
+/test-results/
+/e2e/test-results/
+.nyc_output/
+/playwright-report/
+
 # System files
 .DS_Store
 Thumbs.db

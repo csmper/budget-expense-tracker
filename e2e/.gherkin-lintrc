@@ -1,0 +1,14 @@
+{
+  "extends": "gherkin-lint:recommended",
+  "rules": {
+    "indentation": {
+      "enabled": true,
+      "spaces": 2
+    },
+    "new-line-in-feature-file": "off",
+    "name-length": {
+      "enabled": true,
+      "maxLength": 120
+    }
+  }
+}
